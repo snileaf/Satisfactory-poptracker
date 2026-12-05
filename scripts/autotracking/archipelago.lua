@@ -1,7 +1,83 @@
 require("scripts.autotracking.item_mapping")
 require("scripts.autotracking.location_mapping")
+require("scripts.autotracking.hard_drive_tracking")
 
 CUR_INDEX = -1
+RANDOM_WORLD_ID = nil
+OPENED_DROP_PODS_ID = nil
+RANDOM_WORLD = nil
+OPENED_DROP_PODS = nil
+
+local function CoordinateKey(dropPod)
+    if type(dropPod) ~= "table" then
+        return nil
+    end
+
+    local coordinates = {}
+    for key, value in pairs(dropPod) do
+        local normalizedKey = string.lower(tostring(key))
+        if normalizedKey == "x" or normalizedKey == "y" or normalizedKey == "z" then
+            local number = tonumber(value)
+            if number ~= nil then
+                coordinates[normalizedKey] = math.floor(number + 0.5)
+            end
+        end
+    end
+
+    if coordinates.x == nil or coordinates.y == nil or coordinates.z == nil then
+        return nil
+    end
+    return string.format("%d,%d,%d", coordinates.x, coordinates.y, coordinates.z)
+end
+
+local function ApplyOpenedDropPods(openedDropPods)
+    if RANDOM_WORLD == true or type(openedDropPods) ~= "table" then
+        return
+    end
+
+    Tracker.BulkUpdate = true
+    local seen = {}
+    for _, dropPod in ipairs(openedDropPods) do
+        local key = CoordinateKey(dropPod)
+        if key and not seen[key] then
+            seen[key] = true
+            local locationCode = HARD_DRIVE_LOCATION_LOOKUP[key]
+            if locationCode then
+                local locationObj = Tracker:FindObjectForCode(locationCode)
+                if locationObj and locationObj.AvailableChestCount ~= nil then
+                    locationObj.AvailableChestCount = 0
+                end
+            end
+        end
+    end
+    Tracker.BulkUpdate = false
+end
+
+local function SubscribeHardDriveData()
+    if Archipelago.PlayerNumber > -1 then
+        TEAM_NUMBER = Archipelago.TeamNumber or 0
+        PLAYER_ID = Archipelago.PlayerNumber
+        RANDOM_WORLD_ID = "PTI:"..TEAM_NUMBER..":"..PLAYER_ID..":RandomWorld"
+        OPENED_DROP_PODS_ID = "PTI:"..TEAM_NUMBER..":"..PLAYER_ID..":OpenedDropPods"
+        local keys = {RANDOM_WORLD_ID, OPENED_DROP_PODS_ID}
+        Archipelago:SetNotify(keys)
+        Archipelago:Get(keys)
+    end
+end
+
+local function HandleHardDriveData(key, value)
+    if key == RANDOM_WORLD_ID then
+        RANDOM_WORLD = value == true
+        if RANDOM_WORLD then
+            return
+        end
+        ApplyOpenedDropPods(OPENED_DROP_PODS)
+    elseif key == OPENED_DROP_PODS_ID then
+        OPENED_DROP_PODS = value
+        ApplyOpenedDropPods(value)
+    end
+end
+
 --SLOT_DATA = nil
 
 ALL_LOCATIONS = {}
@@ -257,6 +333,7 @@ local function PreOnClear()
         HINTS_ID = "_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID
         Archipelago:SetNotify({HINTS_ID}) --{HINTS_ID, other vars, ...}
         Archipelago:Get({HINTS_ID}) --{HINTS_ID, other vars, ...}
+        SubscribeHardDriveData()
     end
 
 
@@ -351,6 +428,7 @@ function OnClear(slot_data)
         HINTS_ID = "_read_hints_"..TEAM_NUMBER.."_"..PLAYER_ID
         Archipelago:SetNotify({HINTS_ID})
         Archipelago:Get({HINTS_ID})
+        SubscribeHardDriveData()
     end
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
@@ -513,7 +591,9 @@ end
 ---@param old_value table<integer, APHintMessage>
 function OnNotify(key, value, old_value)
     print("OnNotify", key, value, old_value)
-    if value ~= old_value and key == HINTS_ID then
+    if key == RANDOM_WORLD_ID or key == OPENED_DROP_PODS_ID then
+        HandleHardDriveData(key, value)
+    elseif value ~= old_value and key == HINTS_ID then
         Tracker.BulkUpdate = true
         for _, hint in ipairs(value) do
             if hint.finding_player == Archipelago.PlayerNumber then
@@ -532,7 +612,9 @@ end
 ---@param key string Name of the key that was used to send the message
 ---@param value table<integer, APHintMessage>
 function OnNotifyLaunch(key, value)
-    if key == HINTS_ID then
+    if key == RANDOM_WORLD_ID or key == OPENED_DROP_PODS_ID then
+        HandleHardDriveData(key, value)
+    elseif key == HINTS_ID then
         Tracker.BulkUpdate = true
         for _, hint in ipairs(value) do
             if hint.finding_player == Archipelago.PlayerNumber then

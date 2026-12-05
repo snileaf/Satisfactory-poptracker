@@ -2,7 +2,7 @@
 
 # PopTracker pack for the Satisfactory Archipelago Mod
 
-Recipes, Blueprints/Buildings, MAM Tech Tree Maps, AWESOME Shop Map, Milestone Maps, and all 21 Biome Hard Drive Maps (Manual) are supported.
+Recipes, Blueprints/Buildings, MAM Tech Tree Maps, AWESOME Shop Map, Milestone Maps, and all 21 Biome Hard Drive Maps are supported.
 
 ## Installation
 
