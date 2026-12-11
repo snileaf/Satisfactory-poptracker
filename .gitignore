@@ -8,3 +8,5 @@
 /VisualStudio.gitignore
 /datapackage_url.json
 /.doc
+/scripts/autotracking/scim_data.json
+/scripts/autotracking/compare_hard_drives.py
