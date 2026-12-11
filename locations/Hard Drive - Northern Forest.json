@@ -7,13 +7,13 @@
     "access_rules": [],
     "children": [
       {
-        "name": "-26327 -129048 7781 NF #1",
+        "name": "-26327 -129047 7781 NF #1",
         "access_rules": [
-          "@Modular Frame Recipe"
+          ""
         ],
         "sections": [
           {
-            "name": "Requires 1x Modular Frame",
+            "name": "Open",
             "visibility_rules": [],
             "item_count": 1
           }
