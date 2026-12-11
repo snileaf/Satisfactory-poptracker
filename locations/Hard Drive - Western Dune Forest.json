@@ -71,12 +71,10 @@
       },
       {
         "name": "-121994 166916 -49 WDF #4",
-        "access_rules": [
-          "@Steel Beam Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 4x Steel Beam",
+            "name": "Requires 60 MW",
             "visibility_rules": [],
             "item_count": 1
           }

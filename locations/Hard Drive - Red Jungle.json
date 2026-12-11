@@ -152,11 +152,11 @@
       {
         "name": "-78236 90857 20306 RJ #8",
         "access_rules": [
-          "@Radio Control Unit Recipe,@Radiation Hazard Protection,[@Enemy Hazard Protection]"
+          "@Radiation Hazard Protection,[@Enemy Hazard Protection]"
         ],
         "sections": [
           {
-            "name": "Requires 6x Radio Control Unit - Rad/Alpha Stinger",
+            "name": "Open - Rad/Alpha Stinger",
             "visibility_rules": [],
             "item_count": 1
           }

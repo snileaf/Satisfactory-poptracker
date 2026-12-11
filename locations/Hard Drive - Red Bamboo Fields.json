@@ -51,11 +51,11 @@
 			{
 				"name": "35096 16492 22705 RBF #3",
 				"access_rules": [
-          "@Supercomputer Recipe,@Radiation Hazard Protection,[@Enemy Hazard Protection]"
+          "@Radiation Hazard Protection,[@Enemy Hazard Protection]"
 				],
 				"sections": [
 					{
-						"name": "Requires 7x Supercomputer - Rad/Rad Hog",
+						"name": "Requires 420 MW - Rad/Rad Hog",
 						"visibility_rules": [],
 						"item_count": 1
 					}

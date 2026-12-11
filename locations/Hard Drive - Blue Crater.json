@@ -8,12 +8,10 @@
     "children": [
       {
         "name": "156570 191768 -9312 BC #1",
-        "access_rules": [
-          "@Rubber Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 4x Rubber",
+            "name": "Requires 300 MW",
             "visibility_rules": [],
             "item_count": 1
           }

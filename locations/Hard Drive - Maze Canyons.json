@@ -8,12 +8,10 @@
     "children": [
       {
         "name": "80980 -44100 8303 MC #1",
-        "access_rules": [
-          "@Rotor Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 3x Rotor",
+            "name": "Requires 60 MW",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -53,7 +51,7 @@
         "access_rules": [],
         "sections": [
           {
-            "name": "Requires 50 MW",
+            "name": "Open",
             "visibility_rules": [],
             "item_count": 1
           }

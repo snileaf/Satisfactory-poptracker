@@ -13,7 +13,7 @@
         ],
         "sections": [
           {
-            "name": "Requires 40 MW - Gas/Alpha Stinger",
+            "name": "Open - Gas/Alpha Stinger",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -72,11 +72,11 @@
       {
         "name": "94940 105483 9860 EDF #4",
         "access_rules": [
-          "@Heavy Modular Frame Recipe,@Radiation Hazard Protection,[@Enemy Hazard Protection]"
+          "@Radiation Hazard Protection,[@Enemy Hazard Protection]"
         ],
         "sections": [
           {
-            "name": "Requires 1x Heavy Modular Frame - Rad/Rad Hog",
+            "name": "Open - Rad/Rad Hog",
             "visibility_rules": [],
             "item_count": 1
           }

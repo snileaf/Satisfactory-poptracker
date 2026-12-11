@@ -201,7 +201,7 @@
     "overlay_background": "#000000",
     "access_rules": [
       "recipemotor,@Rotor Recipe,@Stator Recipe",
-      "recipeelectricmotor,@Electromagnetic Control Rod,@Rotor Recipe",
+      "recipeelectricmotor,@Electromagnetic Control Rod Recipe,@Rotor Recipe",
       "reciperigormotor,@Rotor Recipe,@Stator Recipe,@Crystal Oscillator Recipe,@Manufacturer Recipe"
     ]
   },

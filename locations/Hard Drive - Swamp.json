@@ -29,12 +29,10 @@
       },
       {
         "name": "293299 52 523 SW #2",
-        "access_rules": [
-          "@Crystal Oscillator Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 8x Crystal Oscillator",
+            "name": "Requires 85 MW",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -114,11 +112,11 @@
       {
         "name": "232255 79926 -1276 SW #6",
         "access_rules": [
-          "@Turbo Motor Recipe,[@Enemy Hazard Protection]"
+          "[@Enemy Hazard Protection]"
         ],
         "sections": [
           {
-            "name": "Requires 2x Turbo Motor - Gas Stinger",
+            "name": "Requires 200 MW - Gas Stinger",
             "visibility_rules": [],
             "item_count": 1
           }

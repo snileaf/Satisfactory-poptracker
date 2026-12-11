@@ -9,12 +9,25 @@ MAX_MATCH_DISTANCE = 5000  # Unreal units (100 units = 1 meter)
 COORD_TOLERANCE = 0        # Set to e.g. 5 if you want to ignore <=5 unit drift
 
 
+def js_round(val) -> int:
+    """Match JavaScript Math.round() behavior (round half toward +infinity)."""
+    return math.floor(float(val) + 0.5)
+
+
+def biome_sort_key(label: str) -> tuple[str, int, str]:
+    """Sort by biome moniker alphabetically, then by numeric ID (e.g. AC #1 -> ('AC', 1))."""
+    match = re.search(r"\b([A-Za-z]+)\s*#(\d+)\b", label)
+    if match:
+        return (match.group(1).upper(), int(match.group(2)), label)
+    return ("ZZZ", 0, label)
+
+
 def normalize_req(req: str) -> str:
     """Normalize requirement text for reliable comparison."""
     req = req.strip().lower()
     req = re.sub(r"^requires\s+", "", req)
     req = re.sub(r"\s+", " ", req)
-    # Clean common Unreal class names if SCIM exports raw IDs (e.g. Desc_Motor_C -> motor)
+    req = re.sub(r"\bscrews\b", "screw", req)
     req = re.sub(r"\bdesc_([a-z0-9_]+)_c\b", lambda m: m.group(1).replace("_", " "), req)
     return req
 
@@ -27,9 +40,10 @@ def parse_lua(path: Path) -> list[dict]:
 
     for match in pattern.finditer(text):
         x, y, z, value = int(match.group(1)), int(match.group(2)), int(match.group(3)), match.group(4)
-        parts = value.split("/")
+        # Split at most twice so slashes inside hazards (e.g. Rad/Rad Hog) stay intact
+        parts = value.split("/", 2)
         label = parts[1] if len(parts) > 1 else value
-        req_segment = parts[-1] if parts else ""
+        req_segment = parts[2] if len(parts) > 2 else ""
         # Strip trailing hazards like " - Cliff Hog" or " - Gas/Alpha Stinger"
         req_clean = req_segment.split(" - ")[0].strip()
 
@@ -45,56 +59,29 @@ def parse_lua(path: Path) -> list[dict]:
 
 
 def extract_scim_pods(data) -> list[dict]:
-    """
-    Recursively locate drop pod objects inside SCIM's JSON payload.
-    Adjust the field names below if SCIM changes its schema.
-    """
-    pods = []
-
-    def walk(node):
-        if isinstance(node, dict):
-            # Look for objects that have x/y coordinates and drop-pod/requirement fields
-            if "x" in node and "y" in node and any(
-                k in node for k in ("power", "item", "powerNeeded", "itemNeeded", "className", "type")
-            ):
-                # Filter out non-drop-pod markers if this is a combined map file
-                node_str = str(node).lower()
-                if "droppod" in node_str or "drop_pod" in node_str or "power" in node or "item" in node:
-                    pods.append(node)
-                    return
-            for k, v in node.items():
-                if k.lower() in ("drop_pods", "droppods", "hard_drives", "harddrives") and isinstance(v, list):
-                    for item in v:
-                        if isinstance(item, dict) and "x" in item and "y" in item:
-                            pods.append(item)
-                    return
-                walk(v)
-        elif isinstance(node, list):
-            for item in node:
-                walk(item)
-
-    walk(data)
-
+    """Extract drop pods from the exported scim_data.json list."""
+    pods = data if isinstance(data, list) else []
     parsed = []
+
     for p in pods:
-        x = round(float(p["x"]))
-        y = round(float(p["y"]))
+        if not isinstance(p, dict) or "x" not in p or "y" not in p:
+            continue
 
-        # Build a normalized requirement string from SCIM fields
-        power = p.get("power") or p.get("powerNeeded") or 0
-        item = p.get("item") or p.get("itemNeeded") or p.get("requiredItem")
-        qty = p.get("quantity") or p.get("amount") or p.get("itemQuantity")
+        raw_opts = p.get("rawOptions") or {}
+        x = js_round(p["x"])
+        y = js_round(p["y"])
 
-        if isinstance(item, dict):
-            qty = qty or item.get("quantity") or item.get("amount")
-            item = item.get("name") or item.get("className") or str(item)
+        power = p.get("power") or raw_opts.get("power") or raw_opts.get("powerNeeded") or 0
+        item = raw_opts.get("itemName") or p.get("item") or raw_opts.get("item")
+        qty = raw_opts.get("itemQuantity") or p.get("quantity") or raw_opts.get("quantity")
 
+        reqs = []
+        if item:
+            reqs.append(f"{int(qty)}x {item}" if qty else str(item))
         if power and float(power) > 0:
-            req_raw = f"{int(float(power))} MW"
-        elif item:
-            req_raw = f"{int(qty)}x {item}" if qty else str(item)
-        else:
-            req_raw = "Open"
+            reqs.append(f"{int(float(power))} MW")
+
+        req_raw = " + ".join(reqs) if reqs else "Open"
 
         parsed.append({
             "x": x,
@@ -111,10 +98,13 @@ def main():
     scim_json = json.loads(SCIM_FILE.read_text(encoding="utf-8"))
     scim_drives = extract_scim_pods(scim_json)
 
-    print(f"Loaded {len(lua_drives)} drives from Lua, {len(scim_drives)} from SCIM.\n")
+    print(f"Loaded {len(lua_drives)} drives from Lua, {len(scim_drives)} from SCIM.")
     if not scim_drives:
         print("No drop pods detected. Inspect the top-level keys of scim_data.json and update extract_scim_pods().")
         return
+
+    # Print one sample SCIM pod so we can verify the exact item/power field names
+    print("Sample SCIM pod:", json.dumps(scim_drives[0]["raw"]), "\n")
 
     matched_lua_indices = set()
     coord_diffs = []
@@ -148,6 +138,11 @@ def main():
             unmatched_scim.append(scim)
 
     unmatched_lua = [lua for idx, lua in enumerate(lua_drives) if idx not in matched_lua_indices]
+
+    # Sort all Lua-matched results by biome moniker + numeric ID
+    coord_diffs.sort(key=lambda item: biome_sort_key(item[0]["label"]))
+    req_diffs.sort(key=lambda item: biome_sort_key(item[0]["label"]))
+    unmatched_lua.sort(key=lambda lua: biome_sort_key(lua["label"]))
 
     print(f"=== COORDINATE DISCREPANCIES ({len(coord_diffs)}) ===")
     for lua, scim, dx, dy, dist in coord_diffs:

@@ -50,12 +50,10 @@
       },
       {
         "name": "66652 -13642 13421 LF #3",
-        "access_rules": [
-          "@Encased Industrial Beam Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 3x Encased Industrial Beam",
+            "name": "Requires 90 MW",
             "visibility_rules": [],
             "item_count": 1
           }

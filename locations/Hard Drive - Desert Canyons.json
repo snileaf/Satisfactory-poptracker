@@ -9,11 +9,11 @@
       {
         "name": "-56988 -144928 2202 DC #1",
         "access_rules": [
-          "@Rotor Recipe,[@Enemy Hazard Protection]"
+          "[@Enemy Hazard Protection]"
         ],
         "sections": [
           {
-            "name": "Requires 1x Rotor - Cliff Hog",
+            "name": "Requires 120 MW - Cliff Hog",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -29,12 +29,10 @@
       },
       {
         "name": "127216 -116867 -1397 DC #2",
-        "access_rules": [
-          "@Rubber Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 10x Rubber",
+            "name": "Requires 100 MW",
             "visibility_rules": [],
             "item_count": 1
           }

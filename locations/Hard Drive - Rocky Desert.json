@@ -55,7 +55,7 @@
         ],
         "sections": [
           {
-            "name": "Requires 4x Rotor",
+            "name": "Requires 100 MW",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -113,12 +113,10 @@
       },
       {
         "name": "-195756 -59210 -84 RD #6",
-        "access_rules": [
-          "@Screw Recipe"
-        ],
+        "access_rules": [],
         "sections": [
           {
-            "name": "Requires 10x Screw",
+            "name": "Open",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -135,11 +133,11 @@
       {
         "name": "-157080 -67028 11766 RD #7",
         "access_rules": [
-          "@Rotor Recipe,@Gas Hazard Recipe"
+          "@Gas Hazard Protection"
         ],
         "sections": [
           {
-            "name": "Requires 4x Rotor - Gas",
+            "name": "Requires 120 MW - Gas",
             "visibility_rules": [],
             "item_count": 1
           }
@@ -156,7 +154,7 @@
       {
         "name": "-200203 -17767 12193 RD #8",
         "access_rules": [
-          "recipesolidbiofuel,@Gas Hazard Recipe"
+          "recipesolidbiofuel,@Gas Hazard Protection"
         ],
         "sections": [
           {
