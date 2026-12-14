@@ -302,6 +302,7 @@ Entry_Point = satisfactory_location.new("Entry_Point")
 ---helper function that is used to force a graph update on every state change within poptracker.
 function StateChanged()
     stale = true
+    UpdateBroadcastItems()
     -- Entry_Point:discover(AccessibilityLevel.Normal, 0)
 end
 

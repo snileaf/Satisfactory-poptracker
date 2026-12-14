@@ -433,12 +433,75 @@
     ]
   },
   {
+    "name": "Packaged Ionized Fuel Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedionizedfuel,@Packager Recipe,@Ionized Fuel Recipe,@Empty Fluid Tank Recipe"
+    ]
+  },
+  {
     "name": "Packaged Water Recipe",
     "chest_unopened_img": "/images/items/close.png",
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
       "recipepackagedwater,@Packager Recipe,@Water Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Oil Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedoil,@Packager Recipe,@Oil Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Heavy Oil Residue Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedheavyoilresidue,@Packager Recipe,@Heavy Oil Residue Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Liquid Biofuel Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedliquidbiofuel,@Packager Recipe,@Liquid Biofuel Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Alumina Solution Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedaluminasolution,@Packager Recipe,@Alumina Solution Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Sulfuric Acid Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagedsulfuricacid,@Packager Recipe,@Sulfuric Acid Recipe,@Empty Canister Recipe"
+    ]
+  },
+  {
+    "name": "Packaged Nitric Acid Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipepackagednitricacid,@Packager Recipe,@Nitric Acid Recipe,@Empty Canister Recipe"
     ]
   },
   {
@@ -1082,6 +1145,15 @@
     ]
   },
   {
+    "name": "Liquid Biofuel Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipesolidbiofuel,@Water Recipe,@Refinery Recipe,recipeliquidbiofuel"
+    ]
+  },
+  {
     "name": "Oil Recipe",
     "chest_unopened_img": "/images/items/close.png",
     "chest_opened_img": "/images/items/open.png",
@@ -1111,6 +1183,24 @@
       "recipepetroleumdiamonds,@Petroleum Coke Recipe,@Particle Accelerator Recipe",
       "recipepinkdiamonds,@Quartz Crystal Recipe,@Converter Recipe",
       "recipeturbodiamonds,@Packaged Turbofuel Recipe,@Particle Accelerator Recipe"
+    ]
+  },
+  {
+    "name": "Biochemical Sculptor Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipebiochemicalsculptor,@Assembly Director System Recipe,@Ficsite Trigon Recipe,@Water Recipe,@Blender Recipe"
+    ]
+  },
+  {
+    "name": "Ballistic Warp Drive Recipe",
+    "chest_unopened_img": "/images/items/close.png",
+    "chest_opened_img": "/images/items/open.png",
+    "overlay_background": "#000000",
+    "access_rules": [
+      "recipeballisticwarpdrive,@Thermal Propulsion Rocket Recipe,@Singularity Cell Recipe,@Superposition Oscillator Recipe,@Dark Matter Crystal Recipe,@Manufacturer Recipe"
     ]
   },
   {

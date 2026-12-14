@@ -1,0 +1,882 @@
+[
+  {
+    "name": "Iron Ingot Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeironingot.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_001"
+  },
+  {
+    "name": "Iron Plate Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeironplate.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_002"
+  },
+  {
+    "name": "Iron Rod Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeironrod.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_003"
+  },
+  {
+    "name": "Copper Ingot Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecopperingot.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_004"
+  },
+  {
+    "name": "Wire Recipe",
+    "type": "toggle",
+    "img": "images/items/recipewire.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_005"
+  },
+  {
+    "name": "Cable Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecable.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_006"
+  },
+  {
+    "name": "Concrete Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeconcrete.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_007"
+  },
+  {
+    "name": "Screw Recipe",
+    "type": "toggle",
+    "img": "images/items/recipescrew.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_008"
+  },
+  {
+    "name": "Reinforced Iron Plate Recipe",
+    "type": "toggle",
+    "img": "images/items/recipereinforcedironplate.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_009"
+  },
+  {
+    "name": "Biomass (Leaves) Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebiomass.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_010"
+  },
+  {
+    "name": "Biomass (Wood) Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebiomass.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_011"
+  },
+  {
+    "name": "Biomass (Alien Protein) Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebiomass.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_012"
+  },
+  {
+    "name": "Biomass (Mycelia) Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebiomass.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_013"
+  },
+  {
+    "name": "Copper Sheet Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecoppersheet.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_014"
+  },
+  {
+    "name": "Rotor Recipe",
+    "type": "toggle",
+    "img": "images/items/reciperotor.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_015"
+  },
+  {
+    "name": "Modular Frame Recipe",
+    "type": "toggle",
+    "img": "images/items/recipemodularframe.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_016"
+  },
+  {
+    "name": "Smart Plating Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesmartplating.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_017"
+  },
+  {
+    "name": "Solid Biofuel Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesolidbiofuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_018"
+  },
+  {
+    "name": "Steel Ingot Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesteelingot.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_019"
+  },
+  {
+    "name": "Steel Beam Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesteelbeam.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_020"
+  },
+  {
+    "name": "Steel Pipe Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesteelpipe.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_021"
+  },
+  {
+    "name": "Versatile Framework Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeversatileframework.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_022"
+  },
+  {
+    "name": "Encased Industrial Beam Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeencasedindustrialbeam.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_023"
+  },
+  {
+    "name": "Stator Recipe",
+    "type": "toggle",
+    "img": "images/items/recipestator.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_024"
+  },
+  {
+    "name": "Motor Recipe",
+    "type": "toggle",
+    "img": "images/items/recipemotor.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_025"
+  },
+  {
+    "name": "Automated Wiring Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeautomatedwiring.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_026"
+  },
+  {
+    "name": "Plastic Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeplastic.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_027"
+  },
+  {
+    "name": "Rubber Recipe",
+    "type": "toggle",
+    "img": "images/items/reciperubber.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_028"
+  },
+  {
+    "name": "Polymer Resin Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepolymerresin.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_029"
+  },
+  {
+    "name": "Petroleum Coke Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepetroleumcoke.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_030"
+  },
+  {
+    "name": "Circuit Board Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecircuitboard.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_031"
+  },
+  {
+    "name": "Packaged Water Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedwater.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_032"
+  },
+  {
+    "name": "Packaged Oil Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedoil.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_033"
+  },
+  {
+    "name": "Packaged Fuel Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedfuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_034"
+  },
+  {
+    "name": "Packaged Heavy Oil Residue Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedheavyoilresidue.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_035"
+  },
+  {
+    "name": "Liquid Biofuel Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeliquidbiofuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_036"
+  },
+  {
+    "name": "Packaged Liquid Biofuel Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedliquidbiofuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_037"
+  },
+  {
+    "name": "Empty Canister Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeemptycanister.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_038"
+  },
+  {
+    "name": "Computer Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecomputer.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_039"
+  },
+  {
+    "name": "Heavy Modular Frame Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeheavymodularframe.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_040"
+  },
+  {
+    "name": "Modular Engine Recipe",
+    "type": "toggle",
+    "img": "images/items/recipemodularengine.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_041"
+  },
+  {
+    "name": "Adaptive Control Unit Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeadaptivecontrolunit.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_042"
+  },
+  {
+    "name": "Alumina Solution Recipe",
+    "type": "toggle",
+    "img": "images/items/recipealuminasolution.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_043"
+  },
+  {
+    "name": "Packaged Alumina Solution Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedaluminasolution.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_044"
+  },
+  {
+    "name": "Aluminum Scrap Recipe",
+    "type": "toggle",
+    "img": "images/items/recipealuminumscrap.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_045"
+  },
+  {
+    "name": "Aluminum Ingot Recipe",
+    "type": "toggle",
+    "img": "images/items/recipealuminumingot.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_046"
+  },
+  {
+    "name": "Alclad Aluminum Sheet Recipe",
+    "type": "toggle",
+    "img": "images/items/recipealcladaluminumsheet.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_047"
+  },
+  {
+    "name": "Aluminum Casing Recipe",
+    "type": "toggle",
+    "img": "images/items/recipealuminumcasing.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_048"
+  },
+  {
+    "name": "Radio Control Unit Recipe",
+    "type": "toggle",
+    "img": "images/items/reciperadiocontrolunit.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_049"
+  },
+  {
+    "name": "Sulfuric Acid Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesulfuricacid.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_050"
+  },
+  {
+    "name": "Packaged Sulfuric Acid Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagedsulfuricacid.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_051"
+  },
+  {
+    "name": "Battery Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebattery.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_052"
+  },
+  {
+    "name": "Supercomputer Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesupercomputer.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_053"
+  },
+  {
+    "name": "Assembly Director System Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeassemblydirectorsystem.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_054"
+  },
+  {
+    "name": "Encased Uranium Cell Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeencaseduraniumcell.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_055"
+  },
+  {
+    "name": "Electromagnetic Control Rod Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeelectromagneticcontrolrod.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_056"
+  },
+  {
+    "name": "Uranium Fuel Rod Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeuraniumfuelrod.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_057"
+  },
+  {
+    "name": "Magnetic Field Generator Recipe",
+    "type": "toggle",
+    "img": "images/items/recipemagneticfieldgenerator.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_058"
+  },
+  {
+    "name": "Empty Fluid Tank Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeemptyfluidtank.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_059"
+  },
+  {
+    "name": "Heat Sink Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeheatsink.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_060"
+  },
+  {
+    "name": "Cooling System Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecoolingsystem.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_061"
+  },
+  {
+    "name": "Fused Modular Frame Recipe",
+    "type": "toggle",
+    "img": "images/items/recipefusedmodularframe.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_062"
+  },
+  {
+    "name": "Turbo Motor Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeturbomotor.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_063"
+  },
+  {
+    "name": "Thermal Propulsion Rocket Recipe",
+    "type": "toggle",
+    "img": "images/items/recipethermalpropulsionrocket.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_064"
+  },
+  {
+    "name": "Packaged Nitrogen Gas Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagednitrogengas.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_065"
+  },
+  {
+    "name": "Nitric Acid Recipe",
+    "type": "toggle",
+    "img": "images/items/recipenitricacid.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_066"
+  },
+  {
+    "name": "Packaged Nitric Acid Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepackagednitricacid.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_067"
+  },
+  {
+    "name": "Non-Fissile Uranium Recipe",
+    "type": "toggle",
+    "img": "images/items/recipenon-fissileuranium.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_068"
+  },
+  {
+    "name": "Plutonium Pellet Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeplutoniumpellet.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_069"
+  },
+  {
+    "name": "Encased Plutonium Cell Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeencasedplutoniumcell.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_070"
+  },
+  {
+    "name": "Plutonium Fuel Rod Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeplutoniumfuelrod.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_071"
+  },
+  {
+    "name": "Copper Powder Recipe",
+    "type": "toggle",
+    "img": "images/items/recipecopperpowder.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_072"
+  },
+  {
+    "name": "Pressure Conversion Cube Recipe",
+    "type": "toggle",
+    "img": "images/items/recipepressureconversioncube.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_073"
+  },
+  {
+    "name": "Nuclear Pasta Recipe",
+    "type": "toggle",
+    "img": "images/items/recipenuclearpasta.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_074"
+  },
+  {
+    "name": "Diamond Recipe",
+    "type": "toggle",
+    "img": "images/items/recipediamonds.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_075"
+  },
+  {
+    "name": "Time Crystal Recipe",
+    "type": "toggle",
+    "img": "images/items/recipetimecrystal.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_076"
+  },
+  {
+    "name": "Ficsite Ingot Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeficsiteingot(aluminum).png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_077"
+  },
+  {
+    "name": "Ficsite Trigon Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeficsitetrigon.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_078"
+  },
+  {
+    "name": "Biochemical Sculptor Recipe",
+    "type": "toggle",
+    "img": "images/items/recipebiochemicalsculptor.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_079"
+  },
+  {
+    "name": "Dark Matter Residue Recipe",
+    "type": "toggle",
+    "img": "images/items/recipedarkmatterresidue.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_080"
+  },
+  {
+    "name": "Dark Matter Crystal Recipe",
+    "type": "toggle",
+    "img": "images/items/recipedarkmattercrystal.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_081"
+  },
+  {
+    "name": "Superposition Oscillator Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesuperpositionoscillator.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_082"
+  },
+  {
+    "name": "Neural-Quantum Processor Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeneural-quantumprocessor.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_083"
+  },
+  {
+    "name": "AI Expansion Server Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeaiexpansionserver.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_084"
+  },
+  {
+    "name": "Singularity Cell Recipe",
+    "type": "toggle",
+    "img": "images/items/recipesingularitycell.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_085"
+  },
+  {
+    "name": "Ballistic Warpdrive Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeballisticwarpdrive.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_086"
+  },
+  {
+    "name": "Ficsonium Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeficsonium.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_087"
+  },
+  {
+    "name": "Ficsonium Fuel Rod Recipe",
+    "type": "toggle",
+    "img": "images/items/recipeficsoniumfuelrod.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_088"
+  },
+  {
+    "name": "Power Shard (1)",
+    "type": "toggle",
+    "img": "images/items/recipepowershard(1).png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_089"
+  },
+  {
+    "name": "Hatcher Protein",
+    "type": "toggle",
+    "img": "images/items/recipehatcherprotein.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_090"
+  },
+  {
+    "name": "Alien DNA Capsule",
+    "type": "toggle",
+    "img": "images/items/recipealiendnacapsule.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_091"
+  },
+  {
+    "name": "Fabric",
+    "type": "toggle",
+    "img": "images/items/recipefabric.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_092"
+  },
+  {
+    "name": "Caterium Ingot",
+    "type": "toggle",
+    "img": "images/items/recipecateriumingot.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_093"
+  },
+  {
+    "name": "Quickwire",
+    "type": "toggle",
+    "img": "images/items/recipequickwire.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_094"
+  },
+  {
+    "name": "AI Limiter",
+    "type": "toggle",
+    "img": "images/items/recipeailimiter.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_095"
+  },
+  {
+    "name": "High-Speed Connector",
+    "type": "toggle",
+    "img": "images/items/recipehigh-speedconnector.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_096"
+  },
+  {
+    "name": "Quartz Crystal",
+    "type": "toggle",
+    "img": "images/items/recipequartzcrystal.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_097"
+  },
+  {
+    "name": "Silica",
+    "type": "toggle",
+    "img": "images/items/recipesilica.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_098"
+  },
+  {
+    "name": "Crystal Oscillator",
+    "type": "toggle",
+    "img": "images/items/recipecrystaloscillator.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_099"
+  },
+  {
+    "name": "Black Powder",
+    "type": "toggle",
+    "img": "images/items/recipeblackpowder.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_100"
+  },
+  {
+    "name": "Compacted Coal",
+    "type": "toggle",
+    "img": "images/items/recipecompactedcoal.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_101"
+  },
+  {
+    "name": "Turbofuel",
+    "type": "toggle",
+    "img": "images/items/recipeturbofuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_102"
+  },
+  {
+    "name": "Packaged Turbofuel",
+    "type": "toggle",
+    "img": "images/items/recipepackagedturbofuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_103"
+  },
+  {
+    "name": "Smokeless Powder",
+    "type": "toggle",
+    "img": "images/items/recipesmokelesspowder.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_104"
+  },
+  {
+    "name": "Rocket Fuel",
+    "type": "toggle",
+    "img": "images/items/reciperocketfuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_105"
+  },
+  {
+    "name": "Packaged Rocket Fuel",
+    "type": "toggle",
+    "img": "images/items/recipepackagedrocketfuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_106"
+  },
+  {
+    "name": "Ionized Fuel",
+    "type": "toggle",
+    "img": "images/items/recipeionizedfuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_107"
+  },
+  {
+    "name": "Packaged Ionized Fuel",
+    "type": "toggle",
+    "img": "images/items/recipepackagedionizedfuel.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_108"
+  },
+  {
+    "name": "Reanimated SAM",
+    "type": "toggle",
+    "img": "images/items/recipereanimatedsam.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_109"
+  },
+  {
+    "name": "Alien Power Matrix",
+    "type": "toggle",
+    "img": "images/items/recipealienpowermatrix.png",
+    "initial_active_state": false,
+    "overlay_align": "right",
+    "codes": "broadcast_recipe_110"
+  }
+]

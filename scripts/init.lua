@@ -11,11 +11,12 @@ require("scripts.logic.graph_logic.logic_main")
 -- Maps
 Tracker:AddMaps("maps/maps.json")
 
--- Layout
-require("scripts.layouts_import")
-
 -- Locations
 require("scripts.locations_import")
+require("scripts.broadcast")
+
+-- Layout
+require("scripts.layouts_import")
 
 -- AutoTracking for PopTracker
 if PopVersion and PopVersion >= "0.26.0" then
@@ -28,6 +29,7 @@ function OnFrameHandler()
     ScriptHost:AddWatchForCode("StateChanged", "*", StateChanged)
     ScriptHost:AddOnLocationSectionChangedHandler("location_section_change_handler", LocationHandler)
     CreateLuaManualStorageItem("manual_location_storage")
+    UpdateBroadcastItems()
     ForceUpdate()
 end
 require("scripts.luaitems")

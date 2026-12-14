@@ -1,20 +1,54 @@
 {
-    "tracker_broadcast": {
-        "type": "array",
-        "orientation": "vertical",
-        "margin": "0,0",
-        "content": [
-            {
-                "type": "array",
-                "orientation": "vertical",
-                "margin": "0,0",
-                "content": [
-                    {
-                        "type": "layout",
-                        "key": "shared_item_grid_vertical"
-                    }
-                ]
-            }
-        ]
-    }
+  "tracker_broadcast": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "layout",
+        "key": "shared_item_grid_vertical"
+      }
+    ]
+  },
+  "shared_item_grid_vertical": {
+    "type": "itemgrid",
+    "item_margin": "2, 2",
+    "h_alignment": "left",
+    "item_h_alignment": "center",
+    "item_v_alignment": "center",
+    "item_height": 36,
+    "item_width": 36,
+    "rows": [
+      [
+        "broadcast_recipe_001", "broadcast_recipe_002", "broadcast_recipe_003", "broadcast_recipe_004", "broadcast_recipe_005", "broadcast_recipe_006", "broadcast_recipe_007", "broadcast_recipe_008", "broadcast_recipe_009", "broadcast_recipe_010", "broadcast_recipe_011", "broadcast_recipe_012"
+      ],
+      [
+        "broadcast_recipe_013", "broadcast_recipe_014", "broadcast_recipe_015", "broadcast_recipe_016", "broadcast_recipe_017", "broadcast_recipe_018", "broadcast_recipe_019", "broadcast_recipe_020", "broadcast_recipe_021", "broadcast_recipe_022", "broadcast_recipe_023", "broadcast_recipe_024"
+      ],
+      [
+        "broadcast_recipe_025", "broadcast_recipe_026", "broadcast_recipe_027", "broadcast_recipe_028", "broadcast_recipe_029", "broadcast_recipe_030", "broadcast_recipe_031", "broadcast_recipe_032", "broadcast_recipe_033", "broadcast_recipe_034", "broadcast_recipe_035", "broadcast_recipe_036"
+      ],
+      [
+        "broadcast_recipe_037", "broadcast_recipe_038", "broadcast_recipe_039", "broadcast_recipe_040", "broadcast_recipe_041", "broadcast_recipe_042", "broadcast_recipe_043", "broadcast_recipe_044", "broadcast_recipe_045", "broadcast_recipe_046", "broadcast_recipe_047", "broadcast_recipe_048"
+      ],
+      [
+        "broadcast_recipe_049", "broadcast_recipe_050", "broadcast_recipe_051", "broadcast_recipe_052", "broadcast_recipe_053", "broadcast_recipe_054", "broadcast_recipe_055", "broadcast_recipe_056", "broadcast_recipe_057", "broadcast_recipe_058", "broadcast_recipe_059", "broadcast_recipe_060"
+      ],
+      [
+        "broadcast_recipe_061", "broadcast_recipe_062", "broadcast_recipe_063", "broadcast_recipe_064", "broadcast_recipe_065", "broadcast_recipe_066", "broadcast_recipe_067", "broadcast_recipe_068", "broadcast_recipe_069", "broadcast_recipe_070", "broadcast_recipe_071", "broadcast_recipe_072"
+      ],
+      [
+        "broadcast_recipe_073", "broadcast_recipe_074", "broadcast_recipe_075", "broadcast_recipe_076", "broadcast_recipe_077", "broadcast_recipe_078", "broadcast_recipe_079", "broadcast_recipe_080", "broadcast_recipe_081", "broadcast_recipe_082", "broadcast_recipe_083", "broadcast_recipe_084"
+      ],
+      [
+        "broadcast_recipe_085", "broadcast_recipe_086", "broadcast_recipe_087", "broadcast_recipe_088", "broadcast_recipe_089", "broadcast_recipe_090", "broadcast_recipe_091", "broadcast_recipe_092", "broadcast_recipe_093", "broadcast_recipe_094", "broadcast_recipe_095", "broadcast_recipe_096"
+      ],
+      [
+        "broadcast_recipe_097", "broadcast_recipe_098", "broadcast_recipe_099", "broadcast_recipe_100", "broadcast_recipe_101", "broadcast_recipe_102", "broadcast_recipe_103", "broadcast_recipe_104", "broadcast_recipe_105", "broadcast_recipe_106", "broadcast_recipe_107", "broadcast_recipe_108"
+      ],
+      [
+        "broadcast_recipe_109", "broadcast_recipe_110"
+      ]
+    ]
+  }
 }
