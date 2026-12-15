@@ -1159,7 +1159,8 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "@Oil Extractor Recipe"
+      "@Oil Extractor Recipe",
+      "@Resource Well Pressurizer Recipe"
     ]
   },
   {
