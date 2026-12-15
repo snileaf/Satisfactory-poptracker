@@ -3,7 +3,7 @@
         {
             "package_version": "0.1.5",
             "download_url": "https://github.com/snileaf/Satisfactory-poptracker/releases/download/v0.1.5/Satisfactory-PopTracker.v0.1.5.zip",
-            "sha256": "e15bad231936170169980311a46d9eeb67e9f17bf4726f62dbc49f6c44bd2f6d",
+            "sha256": "d89a223adddb3f0f2858a03b0e215eed48cac61994ab2c31e993d44256e2e936",
             "changelog": [
                 "Added harddrive autotracking, fixed map cord and requirement errors, added a compact recipe tracker, and fixed misc issues."
             ]
